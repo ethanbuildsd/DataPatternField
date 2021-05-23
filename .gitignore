@@ -1,0 +1,10 @@
+env/
+*.log
+node_modules/
+build/
+AGENTS.md
+dist/
+.idea/
+__pycache__/
+*.pyc
+.env
