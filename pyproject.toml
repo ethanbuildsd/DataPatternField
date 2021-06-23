@@ -1,0 +1,20 @@
+[project]
+name = "patternpulse"
+version = "0.1.0"
+description = "Sketch lightweight field blueprints for quick mock data." 
+authors = ["ethanbuildsd <vjvivg4716@outlook.com>"]
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.scripts]
+patternpulse-cli = "patternpulse.cli:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
