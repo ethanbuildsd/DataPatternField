@@ -23,3 +23,9 @@ The project ships with a few smoke tests to keep the blueprint generator honest:
 ```bash
 python -m pytest tests
 ```
+
+## Development Notes
+
+- `python -m patternpulse.cli --sample` gives quick feedback before I commit a feature.
+- The `scripts/generate_snapshot.py` helper dumps `snapshot.json` so I can archive a blueprint without rerunning the CLI.
+- Whenever something feels off, rerunning `python -m pytest tests` proves the smoke tests still pass before I push.
